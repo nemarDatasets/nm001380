@@ -1,0 +1,114 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yao, Yuanyuan": {
+      "orcid": "0000-0002-4307-8137",
+      "affiliations": [
+        {
+          "name": "Associatie KU Leuven"
+        }
+      ]
+    },
+    "Salamanca González, Celina": {},
+    "Geirnaert, Simon": {
+      "orcid": "0000-0002-4120-4232",
+      "affiliations": [
+        {
+          "name": "Associatie KU Leuven"
+        }
+      ]
+    },
+    "Gillebert, Céline": {
+      "orcid": "0000-0001-6686-7262",
+      "affiliations": [
+        {
+          "name": "Associatie KU Leuven"
+        }
+      ]
+    },
+    "Tuytelaars, Tinne": {
+      "orcid": "0000-0003-3307-9723",
+      "affiliations": [
+        {
+          "name": "Associatie KU Leuven"
+        }
+      ]
+    },
+    "Bertrand, Alexander": {
+      "orcid": "0000-0002-4827-8568",
+      "affiliations": [
+        {
+          "name": "Associatie KU Leuven"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.48804/5PBGIY",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1088/1741-2552/aea449",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001380",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001380",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Eccentricity and Attention EEG Dataset KU Leuven",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "31.10 GB (317 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "BIDS-formatted raw EEG/EOG recordings from 15 participants performing three visual-attention tasks (AttendCentral, AttendEccentric, IgnoreEccentric) with drifting natural videos presented centrally or eccentrically. The dataset supports research on the eccentricity confound in EEG-based visual attention decoding. It comprises 315 continuous 68-channel BioSemi recordings, converted from the original EEGLAB release to BrainVision format.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system plus 4 EOG channels at 2048 Hz. Participants viewed natural videos and either attended or ignored a drifting eccentric video while responding to fixation-cross dimming or red-circle appearance. Events were derived from photodiode-aligned video event tables.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "visual attention decoding"
+    },
+    {
+      "term": "eccentricity"
+    },
+    {
+      "term": "natural video stimuli"
+    },
+    {
+      "term": "electrooculography"
+    }
+  ],
+  "source_hash": "4791891f77781f2d28bfbb62df2502749769dc9c7a7b79e9e3c3c136e02889ad"
+}
