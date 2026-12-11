@@ -1,0 +1,14 @@
+onset	duration	trial_type	value	sample
+10.0	2.0	cross_dimming	2	20480
+22.7333984375	2.0	cross_dimming	2	46558
+49.60009765625	2.0	circle_appearance	1	101581
+63.7666015625	2.0	cross_dimming	2	130594
+67.966796875	2.0	circle_appearance	1	139196
+75.0	2.0	cross_dimming	2	153600
+92.966796875	2.0	cross_dimming	2	190396
+102.2666015625	2.0	circle_appearance	1	209442
+114.13330078125	2.0	cross_dimming	2	233745
+130.7001953125	2.0	cross_dimming	2	267674
+149.93310546875	2.0	cross_dimming	2	307063
+161.63330078125	2.0	circle_appearance	1	331025
+172.466796875	2.0	cross_dimming	2	353212

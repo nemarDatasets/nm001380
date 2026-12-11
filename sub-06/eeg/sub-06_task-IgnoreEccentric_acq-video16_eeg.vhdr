@@ -1,0 +1,93 @@
+Brain Vision Data Exchange Header File Version 1.0
+; Written using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-06_task-IgnoreEccentric_acq-video16_eeg.eeg
+MarkerFile=sub-06_task-IgnoreEccentric_acq-video16_eeg.vmrk
+DataFormat=BINARY
+; Data orientation: MULTIPLEXED=ch1,pt1, ch2,pt1 ...
+DataOrientation=MULTIPLEXED
+NumberOfChannels=68
+; Sampling interval in microseconds
+SamplingInterval=488.28125
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+; Each entry: Ch<Channel number>=<Name>,<Reference channel name>,
+; <Resolution in "Unit">,<Unit>, Future extensions..
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in channel names are coded as "\1".
+Ch1=A1,,0.1,µV
+Ch2=A2,,0.1,µV
+Ch3=A3,,0.1,µV
+Ch4=A4,,0.1,µV
+Ch5=A5,,0.1,µV
+Ch6=A6,,0.1,µV
+Ch7=A7,,0.1,µV
+Ch8=A8,,0.1,µV
+Ch9=A9,,0.1,µV
+Ch10=A10,,0.1,µV
+Ch11=A11,,0.1,µV
+Ch12=A12,,0.1,µV
+Ch13=A13,,0.1,µV
+Ch14=A14,,0.1,µV
+Ch15=A15,,0.1,µV
+Ch16=A16,,0.1,µV
+Ch17=A17,,0.1,µV
+Ch18=A18,,0.1,µV
+Ch19=A19,,0.1,µV
+Ch20=A20,,0.1,µV
+Ch21=A21,,0.1,µV
+Ch22=A22,,0.1,µV
+Ch23=A23,,0.1,µV
+Ch24=A24,,0.1,µV
+Ch25=A25,,0.1,µV
+Ch26=A26,,0.1,µV
+Ch27=A27,,0.1,µV
+Ch28=A28,,0.1,µV
+Ch29=A29,,0.1,µV
+Ch30=A30,,0.1,µV
+Ch31=A31,,0.1,µV
+Ch32=A32,,0.1,µV
+Ch33=B1,,0.1,µV
+Ch34=B2,,0.1,µV
+Ch35=B3,,0.1,µV
+Ch36=B4,,0.1,µV
+Ch37=B5,,0.1,µV
+Ch38=B6,,0.1,µV
+Ch39=B7,,0.1,µV
+Ch40=B8,,0.1,µV
+Ch41=B9,,0.1,µV
+Ch42=B10,,0.1,µV
+Ch43=B11,,0.1,µV
+Ch44=B12,,0.1,µV
+Ch45=B13,,0.1,µV
+Ch46=B14,,0.1,µV
+Ch47=B15,,0.1,µV
+Ch48=B16,,0.1,µV
+Ch49=B17,,0.1,µV
+Ch50=B18,,0.1,µV
+Ch51=B19,,0.1,µV
+Ch52=B20,,0.1,µV
+Ch53=B21,,0.1,µV
+Ch54=B22,,0.1,µV
+Ch55=B23,,0.1,µV
+Ch56=B24,,0.1,µV
+Ch57=B25,,0.1,µV
+Ch58=B26,,0.1,µV
+Ch59=B27,,0.1,µV
+Ch60=B28,,0.1,µV
+Ch61=B29,,0.1,µV
+Ch62=B30,,0.1,µV
+Ch63=B31,,0.1,µV
+Ch64=B32,,0.1,µV
+Ch65=EXG1,,0.1,µV
+Ch66=EXG2,,0.1,µV
+Ch67=EXG3,,0.1,µV
+Ch68=EXG4,,0.1,µV
+
+[Comment]
+

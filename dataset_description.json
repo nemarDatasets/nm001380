@@ -1,0 +1,29 @@
+{
+  "Name": "Eccentricity and Attention EEG Dataset KU Leuven",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Yao, Yuanyuan",
+    "Salamanca González, Celina",
+    "Geirnaert, Simon",
+    "Gillebert, Céline",
+    "Tuytelaars, Tinne",
+    "Bertrand, Alexander"
+  ],
+  "EthicsApprovals": [
+    "The study was conducted in accordance with the ethical principles of the Declaration of Helsinki, and was approved by the KU Leuven Social and Societal Ethics Committee (Application No. G-2022-4765-R3)."
+  ],
+  "HowToAcknowledge": "Please cite the source dataset (doi:10.48804/5PBGIY) and its paper (doi:10.1088/1741-2552/aea449).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1088/1741-2552/aea449"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.48804/5PBGIY",
+      "URL": "https://doi.org/10.48804/5PBGIY",
+      "Version": "1.0"
+    }
+  ],
+  "Version": "1.0.2"
+}

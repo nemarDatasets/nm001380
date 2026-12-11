@@ -1,0 +1,20 @@
+{
+  "TaskName": "Task 2 (attend, eccentric)",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 2048.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 194.99951171875,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Maintain fixation on the central cross, attend to the video drifting from center to periphery, press o when a red circle appears in the video.",
+  "ManufacturersModelName": "ActiveTwo"
+}

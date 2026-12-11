@@ -1,0 +1,20 @@
+{
+  "TaskName": "Task 3 (attend, central)",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 2048.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 179.99951171875,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Maintain fixation on the central cross, attend to the video remaining centered, press o when a red circle appears in the video.",
+  "ManufacturersModelName": "ActiveTwo"
+}

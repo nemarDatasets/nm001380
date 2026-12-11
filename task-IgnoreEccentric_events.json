@@ -1,0 +1,15 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds from recording start (video frame / 30 fps; segment starts at photodiode-detected video onset)."
+  },
+  "duration": {
+    "Description": "Event duration in seconds (2 s fade-out as stated upstream)."
+  },
+  "trial_type": {
+    "Description": "Stimulus event kind from the source mounted-video tables.",
+    "Levels": {
+      "cross_dimming": "Fixation cross dimming (luminance decrease) at screen center.",
+      "circle_appearance": "Red circle appearance inside the video region."
+    }
+  }
+}
