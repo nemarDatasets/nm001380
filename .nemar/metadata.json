@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Eccentricity and Attention EEG Dataset KU Leuven",
+  "description": "EEG recordings from 15 participants performing three visual-attention tasks (AttendCentral, AttendEccentric, IgnoreEccentric) with drifting natural videos presented centrally or eccentrically. The dataset supports study of the eccentricity confound in EEG-based visual attention decoding. It is a BIDS conversion of the KU Leuven RDR release, with 315 continuous 64-channel EEG and 4-channel EOG recordings sampled at 2048 Hz.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (64 EEG channels plus 4 EOG channels, 2048 Hz). Participants viewed natural videos while attending to or ignoring a central or eccentric video and responding to fixation-cross dimming or red-circle appearance. Original EEGLAB files were converted to BrainVision format with MNE-BIDS, without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Yao, Yuanyuan": {
       "orcid": "0000-0002-4307-8137",
@@ -44,6 +49,33 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "visual attention"
+    },
+    {
+      "term": "eccentricity"
+    },
+    {
+      "term": "attention decoding"
+    },
+    {
+      "term": "natural videos"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.48804/5PBGIY",
@@ -66,14 +98,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Eccentricity and Attention EEG Dataset KU Leuven",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "31.10 GB (317 files)"
   ],
@@ -84,31 +113,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "BIDS-formatted raw EEG/EOG recordings from 15 participants performing three visual-attention tasks (AttendCentral, AttendEccentric, IgnoreEccentric) with drifting natural videos presented centrally or eccentrically. The dataset supports research on the eccentricity confound in EEG-based visual attention decoding. It comprises 315 continuous 68-channel BioSemi recordings, converted from the original EEGLAB release to BrainVision format.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system plus 4 EOG channels at 2048 Hz. Participants viewed natural videos and either attended or ignored a drifting eccentric video while responding to fixation-cross dimming or red-circle appearance. Events were derived from photodiode-aligned video event tables.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    },
-    {
-      "term": "visual attention decoding"
-    },
-    {
-      "term": "eccentricity"
-    },
-    {
-      "term": "natural video stimuli"
-    },
-    {
-      "term": "electrooculography"
-    }
-  ],
-  "source_hash": "4791891f77781f2d28bfbb62df2502749769dc9c7a7b79e9e3c3c136e02889ad"
+  "source_hash": "a29de76bce05d948e021038fe8c90dc8647e982847efcab0c7508c93446f4e24"
 }
